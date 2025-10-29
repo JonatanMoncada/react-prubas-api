@@ -17,7 +17,7 @@ export function Tiempo(){
         
          const miFuncionTiempo = async () => {
             try{
-                const respuesta = await fetch(`http://api.weatherapi.com/v1/current.json?key=46347bbb7ee64f4f956232013252210&q=${buscar}&aqi=no`);
+                const respuesta = await fetch(`https://api.weatherapi.com/v1/current.json?key=46347bbb7ee64f4f956232013252210&q=${buscar}&aqi=no`);
                 const datosJson = await respuesta.json();
                 // console.log(datosJson);
                 setDatosTiempo(datosJson);
